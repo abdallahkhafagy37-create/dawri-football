@@ -1,0 +1,18 @@
+{
+    "name": "دوري الفصول — دوري كرة القدم للمدرسة",
+    "short_name": "دوري الفصول",
+    "description": "إدارة دوري كرة قدم مدرسي: مجموعتان للصفوف، خروج مغلوب ودوري نقاط، ترتيب وبطل بيتحسبوا لوحدهم.",
+    "lang": "ar",
+    "dir": "rtl",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#060D28",
+    "theme_color": "#060D28",
+    "icons": [
+        { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
